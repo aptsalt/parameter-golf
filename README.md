@@ -1,3 +1,7 @@
+> **This is a fork of [openai/parameter-golf](https://github.com/openai/parameter-golf).** Everything on this branch, including this README below the note, the baseline `train_gpt.py` and the leaderboard records, is upstream work by OpenAI and the challenge participants.
+>
+> The fork owner's own work is on the [`submission/leaky-relu-ema-bigram20k`](https://github.com/aptsalt/parameter-golf/tree/submission/leaky-relu-ema-bigram20k) branch ([upstream PR #941](https://github.com/openai/parameter-golf/pull/941)): one submission that builds on earlier community records and combines EMA weight averaging, late quantization-aware training, a 20,480-bucket bigram hash and a 3.5x MLP. It has no measured score yet.
+
 <img width="3840" height="1280" alt="1920x640-discord" src="https://github.com/user-attachments/assets/90607b26-171f-476a-90ae-69b9dbb7cb30" />
 
 <br>
