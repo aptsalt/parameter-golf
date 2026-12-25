@@ -4,7 +4,7 @@
 
 ## Approach
 
-Our own codebase built from scratch, incorporating proven techniques from the leaderboard:
+Built on the repository baseline `train_gpt.py`, incorporating proven techniques from the leaderboard:
 
 ### Architecture (validated in 25 experiments on RTX 4090)
 - **11 layers**, 512d, 8 heads, 4 KV heads
